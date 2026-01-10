@@ -87,7 +87,8 @@ The dashboard is designed as a **one-page, interactive analytical view** to supp
   - Department
   - Country of Origin  
 - Cross-filtering enabled across all visuals  
-
+![image](https://github.com/Shivu7889/Manufacturing_Analytics_PowerBI_Dashboard/blob/d1408c380854c47b4f209da8978190132d5bb331/dashboardpage1.png)
+![image](https://github.com/Shivu7889/Manufacturing_Analytics_PowerBI_Dashboard/blob/d1408c380854c47b4f209da8978190132d5bb331/dashboardpage2.png)
 ---
 
 ## 🧠 Key Business Insights
